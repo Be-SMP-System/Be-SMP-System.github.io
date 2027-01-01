@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BE SMP System</title>
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <img src="images/icon.png" alt="" class="icon">
+  <div class="info"><h1 id="name">BE SMP System</h1><p id="summary"></p><ul id="tags"></ul></div>
+  <button id="lang" type="button">EN</button>
+  <a id="dl" class="btn">ดาวน์โหลด</a>
+</header>
+<nav class="wrap">
+  <button data-tab="about" data-i="about">รายละเอียด</button>
+  <button data-tab="gallery" data-i="gallery">รูปภาพ</button>
+  <button data-tab="versions" data-i="versions">เวอร์ชัน</button>
+</nav>
+<div class="wrap layout">
+  <main>
+    <section id="about">กำลังโหลด…</section>
+    <section id="gallery" hidden></section>
+    <section id="versions" hidden></section>
+  </main>
+  <aside>
+    <img src="images/logo.png" alt="โลโก้ BE SMP System">
+    <dl><dt data-i="game">เวอร์ชันเกม</dt><dd id="game"></dd><dt data-i="platform">แพลตฟอร์ม</dt><dd>Minecraft Bedrock</dd><dt data-i="need">ต้องเปิด</dt><dd>Beta APIs</dd></dl>
+  </aside>
+</div>
+<dialog id="zoom"><img alt=""></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

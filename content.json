@@ -1,0 +1,79 @@
+{
+ "name": "BE SMP System",
+ "summary": {
+  "th": "ระบบ SMP ครบชุดสำหรับ Minecraft Bedrock: เมนู ร้านค้า ประมูล วาร์ป ทีม และกล่องสุ่ม",
+  "en": "A complete SMP system for Minecraft Bedrock: menus, shop, auction house, teleports, teams and crates"
+ },
+ "tags": [
+  "Add-On",
+  "SMP",
+  "เศรษฐกิจ",
+  {
+   "th": "ไทย / อังกฤษ",
+   "en": "Thai / English"
+  }
+ ],
+ "game": "1.26.70+",
+ "versions": [
+  {
+   "version": "3.4.0",
+   "date": "2027-01-02",
+   "file": "download/BE_SMP_System_v3.4.0.mcaddon",
+   "note": {
+    "th": "รองรับ Minecraft 1.26.70 ขึ้นไป",
+    "en": "Supports Minecraft 1.26.70 and newer"
+   }
+  }
+ ],
+ "gallery": [
+  {
+   "src": "images/crate-open.gif",
+   "title": {
+    "th": "เปิดกล่องสุ่ม",
+    "en": "Opening a crate"
+   }
+  },
+  {
+   "src": "images/menu.png",
+   "title": {
+    "th": "เมนูหลัก",
+    "en": "Main menu"
+   }
+  },
+  {
+   "src": "images/hud.png",
+   "title": {
+    "th": "แถบข้อมูลข้างจอ",
+    "en": "Sidebar info"
+   }
+  },
+  {
+   "src": "images/crate.png",
+   "title": {
+    "th": "กล่องเริ่มต้น",
+    "en": "Starter crate"
+   }
+  },
+  {
+   "src": "images/admin.png",
+   "title": {
+    "th": "หน้าแอดมิน",
+    "en": "Admin panel"
+   }
+  },
+  {
+   "src": "images/settings.png",
+   "title": {
+    "th": "ตั้งค่าส่วนตัว",
+    "en": "Personal settings"
+   }
+  },
+  {
+   "src": "images/bots.png",
+   "title": {
+    "th": "บอทผู้เล่น",
+    "en": "Fake players"
+   }
+  }
+ ]
+}
